@@ -220,3 +220,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# YouTube tool outputs (transcripts .txt/.md, downloaded audio/video)
+TOOLS/YOUTUBE/outputs/
